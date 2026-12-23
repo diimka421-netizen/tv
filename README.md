@@ -1,25 +1,15 @@
+# VK TV Mod (Minecraft 1.21.1 NeoForge)
 
-Installation information
-=======
+Мод добавляет рабочий телевизор (2x1 блока), способный воспроизводить онлайн-видео по прямым ссылкам (`.mp4`, `.m3u8`) и через библиотеку WATERMeDIA.
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+## Как собрать готовый `.jar` без установки программ на ПК (через GitHub):
+1. Создайте новый пустой репозиторий на GitHub.
+2. Загрузите все файлы из этого архива в корень репозитория (включая скрытую папку `.github`).
+3. Перейдите во вкладку **Actions** в репозитории GitHub.
+4. Дождитесь завершения задачи **Build NeoForge Mod** (займёт ~2–3 минуты).
+5. Нажмите на завершённую задачу и внизу в разделе **Artifacts** скачайте `vktv-mod-1.21.1`.
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
-
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
-
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
-
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+## Как установить в игру:
+1. Установите **NeoForge 21.1.x** для Minecraft 1.21.1.
+2. Поместите собранный `vktv-1.0.0.jar` в папку `mods`.
+3. Для воспроизведения видео обязательно установите мод-библиотеку **WATERMeDIA** для 1.21.1 NeoForge в ту же папку `mods`.

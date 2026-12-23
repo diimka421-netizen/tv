@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "frame": "minecraft:block/black_concrete",
+    "stand": "minecraft:block/gray_concrete",
+    "particle": "minecraft:block/black_concrete"
+  },
+  "elements": [
+    {
+      "from": [-8, 1, 12],
+      "to": [24, 18, 16],
+      "faces": {
+        "north": { "texture": "#frame" },
+        "east":  { "texture": "#frame" },
+        "south": { "texture": "#frame" },
+        "west":  { "texture": "#frame" },
+        "up":    { "texture": "#frame" },
+        "down":  { "texture": "#frame" }
+      }
+    },
+    {
+      "from": [2, 0, 11],
+      "to": [14, 1, 16],
+      "faces": {
+        "north": { "texture": "#stand" },
+        "east":  { "texture": "#stand" },
+        "south": { "texture": "#stand" },
+        "west":  { "texture": "#stand" },
+        "up":    { "texture": "#stand" },
+        "down":  { "texture": "#stand" }
+      }
+    }
+  ]
+}

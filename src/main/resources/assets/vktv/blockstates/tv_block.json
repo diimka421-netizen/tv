@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "vktv:block/tv_block" },
+    "facing=east":  { "model": "vktv:block/tv_block", "y": 90 },
+    "facing=south": { "model": "vktv:block/tv_block", "y": 180 },
+    "facing=west":  { "model": "vktv:block/tv_block", "y": 270 }
+  }
+}
